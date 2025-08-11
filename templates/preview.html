@@ -1,0 +1,29 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preview</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin: 0; padding: 0; background: #0f1220; color: #e6e6e6; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 40px 16px; }
+    .card { background: #161a2b; border: 1px solid #262b45; border-radius: 16px; padding: 24px; box-shadow: 0 10px 24px rgba(0,0,0,.25); }
+    h1 { margin: 0 0 12px; font-size: 24px; }
+    video { width: 100%; border-radius: 12px; margin-top: 12px; background:#000; }
+    a { color: #93c5fd; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Preview</h1>
+      <video controls autoplay muted playsinline>
+        <source src="{{ videopath }}" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <p><a href="{{ videopath }}">Open raw video</a></p>
+    </div>
+  </div>
+</body>
+</html>
